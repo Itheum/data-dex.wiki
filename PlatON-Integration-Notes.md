@@ -1,4 +1,4 @@
-Meeting with PlatON Core Team on 7/12/21
+## Technical Meeting with PlatON Core Team on 7/12/21
 
 ITM: Itheum Team
 PLT: PlatON Team
