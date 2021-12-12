@@ -12,3 +12,9 @@ PLT: PlatON Team
 
 Next Steps: Work with PlatON team to get the Data Node running and load the data in.
 
+## [Update 12/12/2021]
+
+- Design has been complete
+
+![PlatOn - Itheum Integration](https://github.com/Itheum/architecture-diagrams/blob/main/partner_integrations.png)
+
