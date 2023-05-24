@@ -6,7 +6,7 @@
 	d. MP3
 	e. MP4
 2. App connector to the marketplace
-3. The explorer should be able to see the files in your wallet 
+3. The explorer should be able to see the owned Owned files in their wallet 
         a. Sorted by file type
 
 # [Data NFT Marketplace] [Profile Page]
