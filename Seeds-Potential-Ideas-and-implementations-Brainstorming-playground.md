@@ -10,18 +10,18 @@
         a. Sorted by file type
 
 # [Data NFT Marketplace] [Profile Page]
-	1. Account specifics
-		a. Account Address
-		b. Total created dataset count, grouped by unique datasets
-		c. Volume procured
-			i. Itheum
-			ii. Datasets sales count
-	2. Published dataset list
-	3. Activity list/graph per dataset
-	4. Reputation
-	5. Uptime score
-	6. Message
-	7. User datadex activity
+1. Account specifics
+	a. Account Address
+	b. Total created dataset count, grouped by unique datasets
+	c. Volume procured
+		i. Itheum
+		ii. Datasets sales count
+2. Published dataset list
+3. Activity list/graph per dataset
+4. Reputation
+5. Uptime score
+6. Message
+7. User datadex activity
 For example: Procuring other datasets.
 
 # [Browser] [Integrations][Opera]
