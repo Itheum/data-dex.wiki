@@ -1,6 +1,7 @@
 # [Data NFT explorer]
+Rationale: This component serves the purpose of enabling users to essentially view their owned Data NFT contents. It also serves to be a security mechanism to avoid offline redistribution of static files like Excel sheets(and so on) that breach the procurement terms.
 1. View main file types
-	a. Json
+	a. JSON
 	b. Excel
 	c. CSV
 	d. MP3
@@ -8,6 +9,11 @@
 2. App connector to the marketplace
 3. The explorer should be able to see the owned Owned files in their wallet 
         a. Sorted by file type
+4. Data NFT details and Data NFT link to marketplace instance.
+5. Data NFT Activity/history and statistics(uptime, available quantity, etc).
+6. Wallets integration.
+7. Feedback/message mechanism to Creator.
+8. Notifications, like the last updated. (If the data creator adds more value the Data NFT, the owner should get relevant notifications)
 
 # [Data NFT Marketplace] [Profile Page]
 1. Account specifics
