@@ -14,6 +14,7 @@ Rationale: This component serves the purpose of enabling users to essentially vi
 6. Wallets integration.
 7. Feedback/message mechanism to Creator.
 8. Notifications, like the last updated. (If the data creator adds more value the Data NFT, the owner should get relevant notifications)
+9. Reviews and ratings.
 
 # [Data NFT Marketplace] [Profile Page]
 1. Account specifics
