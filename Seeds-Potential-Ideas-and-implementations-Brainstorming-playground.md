@@ -38,8 +38,8 @@ For example: Procuring other datasets.
 
 # [Data NFT Marketplace] [Misc]
 1. Providing a JS component for web2 platforms to help their users mint on the Datadex.
-	a. Web2 websites will be provided a snippet/library to enable mint from their web2 pages.
-	b. Upon clicking the button to mint, the user is sent to the Datadex minter form with values auto-populated; mainly URL for their dataset/stream to be minted.
+ 	a. Web2 websites will be provided a snippet/library to enable mint from their web2 pages.
+ 	b. Upon clicking the button to mint, the user is sent to the Datadex minter form with values auto-populated; mainly URL for their dataset/stream to be minted.
 2. Additional URL or config available to procurers of data NFTs. This will entail the Data NFT statistics.
 	a. Uptime score
 	b. Active status
