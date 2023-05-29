@@ -23,10 +23,10 @@ The objective of the Itheum Explorer is to provide users with a means to view th
 
 Foreseeable benefits of the Itheum explorer include
 
-Ability to view and interpret raw Data
-Ability to avoid offline distribution of static files
-Notifications on important messages on streams.
-Creator feedback, enabling the creator to iterate accordingly.
+1. Ability to view and interpret raw Data
+2. Ability to avoid offline distribution of static files
+3. Notifications on important messages on streams.
+4. Creator feedback, enabling the creator to iterate accordingly.
 
 ## Target Audience
 Target audience is dependent on the datasets. Therefore this could be domain specific
