@@ -5,7 +5,7 @@ The objective of the Itheum Explorer is to provide users with a means to view th
 1.  The Itheum explorer will be available via web browser and will connect to multiple wallets; xportal, web wallet, Defi browser extension, ledger.
 2.  The Itheum explorer will support the below file types.
      * JSON: Users will be able to view and explore JSON files, which are commonly used for structured data storage and exchange. This can change depending on the App being used.
-     * Excel: Excel files, containing tabular data and various data manipulation features, can be viewed within the explorer interface.
+     * Excel: Excel files, containing tabular data can be viewed within the explorer interface.
      * MP3: The explorer will provide a means to play and listen to MP3 audio files.
      * MP4: The explorer will provide a means to play and listen to MP4 Video files.
 3.  Ability to view activity/history of the Data NFT.
